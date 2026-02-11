@@ -4,6 +4,7 @@
 
 [node name="player" type="CharacterBody2D" unique_id=29604656]
 script = ExtResource("1_3vyb7")
+metadata/color = Color(0.615164, 0.012295433, 0.39977485, 1)
 
 [node name="Polygon2D" type="Polygon2D" parent="." unique_id=481529889]
 color = Color(0.16862746, 0.47058824, 1, 1)
