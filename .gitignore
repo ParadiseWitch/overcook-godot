@@ -1,0 +1,19 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+.import/
+*.translation
+
+# 构建文件
+export.cfg
+export_presets.cfg
+*.exe
+*.pck
+*.app
+*.dmg
+*.zip
+
+# 系统文件
+.DS_Store
+Thumbs.db
+

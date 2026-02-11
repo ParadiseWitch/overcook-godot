@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://be8qbmt0fe144"]
+
+[ext_resource type="Script" uid="uid://wddgu6jaiy0m" path="res://scripts/player.gd" id="1_3vyb7"]
+
+[node name="player" type="CharacterBody2D" unique_id=29604656]
+script = ExtResource("1_3vyb7")
+
+[node name="Polygon2D" type="Polygon2D" parent="." unique_id=481529889]
+color = Color(0.16862746, 0.47058824, 1, 1)
+polygon = PackedVector2Array(-2, -2, 2, 0, -2, 2)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=234480415]
+visible = false
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1048192500]
+polygon = PackedVector2Array(-2, -2, 2, 0, -2, 2)
